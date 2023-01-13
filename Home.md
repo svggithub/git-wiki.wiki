@@ -11,7 +11,7 @@ Welcome to the git-wiki wiki!
 
 # Example Image Insert
 
-| Copy and Paste the image where you want 
-| or Press Image Button and Give URL
+| Copy and Paste  or Drog and Drop the image where you want 
+| or Press Image Button and give URL
 
 
