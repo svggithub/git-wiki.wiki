@@ -1,5 +1,3 @@
-![img](C:\Users\venus\OneDrive\Desktop\AWS_Review_ScreenShots\AWS_Storage.png)
-
 Welcome to the git-wiki wiki!
 
 # git Terminology : 
@@ -10,3 +8,4 @@ Welcome to the git-wiki wiki!
 
 > **Dashboards & Visualizations** ( to create Dashboards ) 
 
+![git](https://app.box.com/s/br1q3bxis15lylwipmad6bw434uuvtif)
