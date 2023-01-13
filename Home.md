@@ -1,4 +1,4 @@
-Welcome to the git-wiki wiki!
+![img]("C:\Users\venus\OneDrive\Desktop\AWS_Review_ScreenShots\AWS_Storage.png")Welcome to the git-wiki wiki!
 
 # git Terminology : 
 ##  Splunk Cloud
