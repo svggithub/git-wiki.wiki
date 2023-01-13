@@ -1,3 +1,5 @@
+![img](https://app.box.com/s/br1q3bxis15lylwipmad6bw434uuvtif)
+
 Welcome to the git-wiki wiki!
 
 # git Terminology : 
