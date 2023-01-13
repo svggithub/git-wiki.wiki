@@ -11,3 +11,4 @@ Welcome to the git-wiki wiki!
 > **Dashboards & Visualizations** ( to create Dashboards ) 
 > > ![git1](https://user-images.githubusercontent.com/25331971/212437114-fc934451-1b46-4237-8260-fc982e26e763.png)
 
+![image](https://user-images.githubusercontent.com/25331971/212437202-b4dd0cfc-617b-46cc-879a-4dfea2db98ae.png)
