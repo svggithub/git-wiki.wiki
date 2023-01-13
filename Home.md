@@ -10,4 +10,3 @@ Welcome to the git-wiki wiki!
 
 > **Dashboards & Visualizations** ( to create Dashboards ) 
 
-![git](https://app.box.com/s/br1q3bxis15lylwipmad6bw434uuvtif)
