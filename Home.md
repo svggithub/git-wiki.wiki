@@ -16,6 +16,17 @@ Welcome to the git-wiki wiki!
 > ![tinygit](https://user-images.githubusercontent.com/25331971/212438834-59481802-5f37-4db3-814f-9afa5966c6fe.png)
 
 # Example Collapsed Section 
+<details><summary>CLICK ME</summary>
+<p>
+
+#### We can hide anything, even code!
+
+```ruby
+   puts "Hello World"
+```
+
+</p>
+</details>
 
 
 
