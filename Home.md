@@ -9,5 +9,5 @@ Welcome to the git-wiki wiki!
 > **Pivot** ( Use it to create Tables and Charts with SPL ) 
 
 > **Dashboards & Visualizations** ( to create Dashboards ) 
-![git1](https://user-images.githubusercontent.com/25331971/212437114-fc934451-1b46-4237-8260-fc982e26e763.png)
+> > ![git1](https://user-images.githubusercontent.com/25331971/212437114-fc934451-1b46-4237-8260-fc982e26e763.png)
 
