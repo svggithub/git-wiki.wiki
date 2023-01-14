@@ -28,6 +28,14 @@ Welcome to the git-wiki wiki!
 </p>
 </details>
 
+# Example Creating and Highlighting code blocks
+## Fenced code blocks
+```
+function test() {
+  console.log("notice the blank line before this function?");
+}
+```
+
 
 
 
