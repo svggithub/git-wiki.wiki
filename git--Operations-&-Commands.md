@@ -53,7 +53,19 @@ Setting Values :
 
 ![image](https://user-images.githubusercontent.com/25331971/212449085-54511a69-c463-4669-a586-3e6472023223.png)
 
-
+# git Vocabulary : 
+* Branch
+ > Indicator of divergaence from base
+* Commit
+ > Point in time snapshot of repository with changes
+* Issue
+ > Defects, Tasks, or Feature requests
+* Organization
+ > Collection fo Repositories
+* Pull Request
+ > Comparision of edits to see if teams wants to accept changes 
+* Repository
+ > Colletion of stored code
 
 
 
