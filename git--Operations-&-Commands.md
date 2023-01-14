@@ -42,7 +42,18 @@ Setting Values :
 ### `git config --gloabl user.name "svggithub"`
 ### `git config --gloabl user.email "venuinbox@gmail.com"`
 # git Operations : 
-* Creating Reposiotry
+* Creating Repository
+  > git init
+* Making Changes to Repository
+  > git status , git add, git commit
+* Parallel Development
+  > git branch , git merge , git rebase
+* Synchronizing Repositories
+  > git add origin, git push, git pull
+
+![image](https://user-images.githubusercontent.com/25331971/212449085-54511a69-c463-4669-a586-3e6472023223.png)
+
+
 
 
 
