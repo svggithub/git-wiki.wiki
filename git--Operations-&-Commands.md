@@ -41,12 +41,9 @@ user.email=venuinbox@gmail.com
 Setting Values : 
 ### `git config --gloabl user.name "svggithub"`
 ### `git config --gloabl user.email "venuinbox@gmail.com"`
+# git Operations : 
+* Creating Reposiotry
 
 
 
-# Stack DEPLOY
 
-`aws cloudformation deploy --stack-name "$BUCKET_STACK" \
-    --template-file templates/aws/cloudformation/account-buckets.yaml \
-    --parameter-overrides \
-        pProjectName=$PROJECT_NAME`
