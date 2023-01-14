@@ -80,7 +80,12 @@ Visit https://github.com
 
 www.memoralbums.com
 
-# Example : 
+# Example :  Task List
 - [x] #739
 - [ ] https://github.com/octo-org/octo-repo/issues/740
 - [ ] Add delight to the experience when all tasks are complete :tada:
+
+# Example : Permalink to a code snippet
+Refer GitHub Docs for steps.
+
+
