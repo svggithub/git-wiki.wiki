@@ -72,3 +72,6 @@ Setting Values :
 * ### Index / Staging
 * ### Repository  (Object Storage) 
 
+* Files can be in one of two stages : ### tracked  or ### untracked
+
+
