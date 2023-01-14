@@ -42,29 +42,29 @@ Setting Values :
 ### `git config --gloabl user.name "svggithub"`
 ### `git config --gloabl user.email "venuinbox@gmail.com"`
 # git Operations : 
-* Creating Repository
+* ### Creating Repository
   > git init
-* Making Changes to Repository
+* ### Making Changes to Repository
   > git status , git add, git commit
-* Parallel Development
+* ### Parallel Development
   > git branch , git merge , git rebase
-* Synchronizing Repositories
+* ### Synchronizing Repositories
   > git add origin, git push, git pull
 
 ![image](https://user-images.githubusercontent.com/25331971/212449085-54511a69-c463-4669-a586-3e6472023223.png)
 
 # git Vocabulary : 
-* Branch
+* ### Branch
  > Indicator of divergaence from base
-* Commit
+* ### Commit
  > Point in time snapshot of repository with changes
-* Issue
+* ### Issue
  > Defects, Tasks, or Feature requests
-* Organization
+* ### Organization
  > Collection fo Repositories
-* Pull Request
+* ### Pull Request
  > Comparision of edits to see if teams wants to accept changes 
-* Repository
+* ### Repository
  > Colletion of stored code
 
 # git Internals : 
