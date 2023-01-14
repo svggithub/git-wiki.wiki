@@ -73,3 +73,8 @@ graph TD;
     C-->D;
 ```
 
+# Example : Autolinked references and URLs
+GitHub automatically creates links from standard URLs.
+
+Visit https://github.com
+
