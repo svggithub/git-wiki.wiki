@@ -10,8 +10,7 @@
 ### `git config --list`
 <details><summary>Terminal Output</summary>
 <p>
-`
-C:\Users\venus>git config --list
+``C:\Users\venus>git config --list
 diff.astextplain.textconv=astextplain
 filter.lfs.clean=git-lfs clean -- %f
 filter.lfs.smudge=git-lfs smudge -- %f
@@ -31,11 +30,10 @@ filter.lfs.required=true
 filter.lfs.clean=git-lfs clean -- %f
 filter.lfs.smudge=git-lfs smudge -- %f
 user.name=svggithub
-user.email=venuinbox@gmail.com
-`
-
+user.email=venuinbox@gmail.com``
 </p>
 </details>
+
 ### `git config --gloabl user.name "venu"`
 
 
