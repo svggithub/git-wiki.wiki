@@ -45,8 +45,22 @@ markdown = Redcarpet.new("Hello World!")
 puts markdown.to_html
 ```
 
+Example to Syntax Highlight shell code 
 
+```shell
+#!/bin/bash
 
+while true;
+do
+   read -erp " Is this Gov Cloud Account ? " yn
+   case $yn in
+      [yY]* ) GOV_CLOUD="yes"; break;;
+      [nN]* ) GOV_CLOUD="no"; break;;
+      *) echo " Please enter a valid answer";;
+    esac
+done
+```
 
+# Example : Create a Diagram
 
 
