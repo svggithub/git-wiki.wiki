@@ -68,5 +68,7 @@ Setting Values :
  > Colletion of stored code
 
 # git Internals : 
-
+* ### Working Directory
+* ### Index / Staging
+* ### Repository  (Object Storage) 
 
