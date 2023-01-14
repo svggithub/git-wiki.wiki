@@ -1,11 +1,11 @@
-## Display git version :
+# Display git version :
 ### `git version `
 
 ### `git --version` 
 ```shell 
 git version 2.35.1.windows`
 ```
-## Customizing your git environment:
+# Customizing your git environment:
 
 ### `git config --list`
 <details><summary>Terminal Output</summary>
