@@ -1,7 +1,7 @@
 
 Welcome to the git-wiki wiki!
 
-# Example Table 
+# Example :  Table 
 
 | Command | Description | Full Example | Sample Output |
 | --- | --- | --- | --- |
@@ -9,13 +9,13 @@ Welcome to the git-wiki wiki!
 | git status | List all new or modified files |`git status ` |
 | git diff | Show file differences that haven't been staged | `Comamnd Here ` |
 
-# Example Image Insert
+# Example : Image Insert
 
 | Copy and Paste  or Drag and Drop the image where you want 
 | or Press Image Button and give URL
 > ![tinygit](https://user-images.githubusercontent.com/25331971/212438834-59481802-5f37-4db3-814f-9afa5966c6fe.png)
 
-# Example Collapsed Section 
+# Example : Collapsed Section 
 <details><summary>CLICK ME</summary>
 <p>
 
@@ -28,7 +28,7 @@ Welcome to the git-wiki wiki!
 </p>
 </details>
 
-# Example Creating and Highlighting code blocks
+# Example : Creating and Highlighting code blocks
 
 ```
 function test() {
@@ -37,7 +37,7 @@ function test() {
 ```
 
 ## Fenced code blocks
-Example to Syntax Highlight Ruby code 
+Example to : Syntax Highlight Ruby code 
 
 ```ruby
 require 'redcarpet'
@@ -45,7 +45,7 @@ markdown = Redcarpet.new("Hello World!")
 puts markdown.to_html
 ```
 
-Example to Syntax Highlight shell code 
+Example to :  Syntax Highlight shell code 
 
 ```shell
 #!/bin/bash
@@ -63,4 +63,13 @@ done
 
 # Example : Create a Diagram
 
+Here is a simple flow chart:
+
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
 
