@@ -1,11 +1,11 @@
-# Display git version 
-
+## Display git version :
 ### `git version `
 
 ### `git --version` 
->  ` git version 2.35.1.windows`
-
-# Customizing your git environment 
+```shell 
+git version 2.35.1.windows`
+```
+## Customizing your git environment:
 
 ### `git config --list`
 <details><summary>Terminal Output</summary>
@@ -38,8 +38,9 @@ user.email=venuinbox@gmail.com
 </p>
 </details>
 
-### `git config --gloabl user.name "venu"`
-
+Setting Values : 
+### `git config --gloabl user.name "svggithub"`
+### `git config --gloabl user.email "venuinbox@gmail.com"`
 
 
 
