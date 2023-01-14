@@ -64,7 +64,7 @@ Setting Values :
  > Collection fo Repositories
 * Pull Request
  > Comparision of edits to see if teams wants to accept changes 
-*** Repository**
+* Repository
  > Colletion of stored code
 
 
