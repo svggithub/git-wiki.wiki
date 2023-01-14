@@ -67,6 +67,6 @@ Setting Values :
 * Repository
  > Colletion of stored code
 
-
+# git Internals : 
 
 
